@@ -1,0 +1,16 @@
+# Python temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environment
+.venv/
+
+# MLflow local tracking files
+mlflow.db
+mlruns/
+notebooks/mlflow.db
+notebooks/mlruns/
+
+# OS files
+.DS_Store
